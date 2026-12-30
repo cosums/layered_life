@@ -40,5 +40,3 @@ function life_games:drop_slot {slot:"armor.legs"}
 function life_games:drop_slot {slot:"armor.feet"}
 function life_games:drop_slot {slot:"weapon.offhand"}
 clear @s
-
-say dropped inventory

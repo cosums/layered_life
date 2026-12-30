@@ -1,3 +1,5 @@
 # fall down
-scoreboard players set #current Layers 5
-scoreboard players set @a[scores={Layers=4}] Layers 5
+function life_games:layers/fall_down
+execute as @a[scores={Layers=5}] run playsound block.respawn_anchor.charge master
+
+schedule function life_games:phases/phase_9 3000s

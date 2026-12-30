@@ -14,21 +14,21 @@ execute in life_games:flat_world run worldborder set 750
 execute in life_games:void_world run worldborder set 750
 
 # team setup
+team add dark_red
 team add red
 team add orange
 team add yellow
 team add green
-team add dark-green
 team add out
 
+team modify dark_red color dark_red
 team modify red color red
 team modify orange color gold
 team modify yellow color yellow
 team modify green color green
-team modify dark-green color dark_green
 team modify out color gray
 
-team join dark-green @a
+team join green @a
 
 # death scoreboards
 scoreboard objectives add Deaths minecraft.custom:minecraft.deaths
@@ -56,3 +56,5 @@ scoreboard players set #current Layers 1
 
 # use for straggler handling
 tag @a add Setup
+
+schedule function life_games:phases/phase_1 3000s

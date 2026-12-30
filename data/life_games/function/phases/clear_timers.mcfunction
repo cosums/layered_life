@@ -1,0 +1,9 @@
+schedule clear life_games:phases/phase_1
+schedule clear life_games:phases/phase_2
+schedule clear life_games:phases/phase_3
+schedule clear life_games:phases/phase_4
+schedule clear life_games:phases/phase_5
+schedule clear life_games:phases/phase_6
+schedule clear life_games:phases/phase_7
+schedule clear life_games:phases/phase_8
+schedule clear life_games:phases/phase_9
