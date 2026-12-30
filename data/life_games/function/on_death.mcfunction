@@ -10,6 +10,6 @@ team join orange @s[scores={Deaths=3}]
 team join red @s[scores={Deaths=4}]
 
 team join out @s[scores={Deaths=5}]
-gamemode spectator @s[scores={Deaths=5}]
+gamemode spectator @s[scores={Deaths=5..}]
 
 execute if score @s Deaths matches 5.. run function life_games:go_out
