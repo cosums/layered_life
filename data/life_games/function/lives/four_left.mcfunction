@@ -1,1 +1,1 @@
-execute in life_games:cave_world run tp 4644 80 3283
+execute in life_games:cave_world run tp 3931 65 -391

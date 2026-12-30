@@ -1,1 +1,1 @@
-execute in life_games:floating_world run tp 292 163 693
+execute in life_games:floating_world run tp 2800 500 995

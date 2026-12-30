@@ -1,1 +1,1 @@
-execute in life_games:void_world run tp 0 500 0
+execute in life_games:void_world run tp 0 100 0
