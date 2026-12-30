@@ -1,0 +1,1 @@
+execute in life_games:flat_world run tp 401 300 1447

@@ -1,0 +1,1 @@
+execute in life_games:void_world run tp 0 500 0
