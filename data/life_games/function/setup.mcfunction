@@ -2,6 +2,7 @@
 difficulty hard
 weather clear
 gamerule advance_weather false
+gamerule keep_inventory true
 gamemode survival @a
 time set 0
 
