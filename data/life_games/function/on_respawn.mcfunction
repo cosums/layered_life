@@ -1,6 +1,7 @@
 scoreboard players set @s JustRespawned 0
 
 effect give @s resistance 60 255 true
+effect give @s weakness 60 255 true
 playsound block.respawn_anchor.charge master @s
 
 # if deaths more than or equal to current layer than fall to the next
